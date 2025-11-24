@@ -55,7 +55,12 @@ The file that declares all your custom moon texture, as a JSON file format, shou
 ```
 
 ## Testing
-Moon Texture selections
+`BetterMoonLight` Mod also scans `<LocalMods>` folder to search for local moon texture pack
+(in Windows system, it should be at `C:\Users\<your user>\AppData\LocalLow\Colossal Order\Cities Skylines II\Mods`). 
+So you can copy your texture pack to test your texture in game (and keep the folder structure above, except `Properties` folder)
+
+If you update your texture or configs when game is running, you can find an reload button in Developer's Panel > `BetterMoonLight` tab, and new textures & selections should be loaded if everything works fine.
+(The `BetterMoonLight` tab will shown only if `Show Options in Developer Panel` checked in Mod Setting Options)
 
 ## Localizations
 All moon texture selections shown in BetterMoonLight in front-end settings can be translated 
