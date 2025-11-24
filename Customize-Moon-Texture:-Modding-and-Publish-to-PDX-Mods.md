@@ -100,4 +100,8 @@ Then in any language config file (eg. lang\en-US.json for English localization t
 `BetterMoonLight` mod will choose to display `<SCOPE_NAME>.<ASSET_NAME>` in front-end UI. 
 Still use above example, the selection will be display as "YourTexturePackName.YourSelectionName".
 
+## Example Mod
+
+https://github.com/Cmyna/BetterMoonLight.EarthTexturePack
+
 ## TODO
