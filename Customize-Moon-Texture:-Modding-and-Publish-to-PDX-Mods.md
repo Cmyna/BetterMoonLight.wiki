@@ -28,7 +28,7 @@ DesertMapThemeTexturePack/
 │   └── ....json                             # any other language localization configs
 ```
 
-### betterMoonLight.moonTextures.json
+## betterMoonLight.moonTextures.json
 The file that declares all your custom moon texture, as a JSON file format, should be written like below:
 ```jsonc
 {
@@ -54,7 +54,10 @@ The file that declares all your custom moon texture, as a JSON file format, shou
 }
 ```
 
-### Localizations
+## Testing
+Moon Texture selections
+
+## Localizations
 All moon texture selections shown in BetterMoonLight in front-end settings can be translated 
 by providing localization configs files to `I180 Everywhere` mod in `\lang` folder.
 For each of your selections delcared in `betterMoonLight.moonTextures.json`, the localized text key should be: 
@@ -64,6 +67,32 @@ For each of your selections delcared in `betterMoonLight.moonTextures.json`, the
 The `<SCOPE_NAME>` is the value of "scope" key defined in `betterMoonLight.moonTextures.json`,
 and the `<ASSET_NAME>` is the value of "name" key from any moon texture asset definition.
 
+As following example, you have defined the scope as "YourTexturePackName" and one asset name as "YourSelectionName",
+the localized text key should be "BetterMoonLight.Texture[YourTexturePackName.YourSelectionName]"
+```jsonc
+{
+    "scope": "YourTexturePackName",
+    "assets": [
+        /* ... */
+        {
+             "name": "YourSelectionName",
+             "albedo": "..."
+             /* ... */
+        }
+    ]
+}
+```
+Then in any language config file (eg. lang\en-US.json for English localization text ), add entry below to translate your texture selection:
+```jsonc
+{
+    /* ... */
+    "BetterMoonLight.Texture[YourTexturePackName.YourSelectionName]": "Your Selection been translated"
+    /* ... */
+}
+```
 
+### What if localization missing?
+`BetterMoonLight` mod will choose to display `<SCOPE_NAME>.<ASSET_NAME>` in front-end UI. 
+Still use above example, the selection will be display as "YourTexturePackName.YourSelectionName".
 
 ## TODO
